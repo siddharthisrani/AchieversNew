@@ -54,33 +54,33 @@ const mentors = [
     ],
   },
 
-  {
-    id: 2,
-    name: "Aalok Sir",
-    role: "Java & Flutter Expert",
-    image: "/Aalok.png",
+  // {
+  //   id: 2,
+  //   name: "Aalok Sir",
+  //   role: "Java & Flutter Expert",
+  //   image: "/Aalok.png",
 
-    experience: 7,
-    students: 1500,
-    projects: 80,
+  //   experience: 7,
+  //   students: 1500,
+  //   projects: 80,
 
-    description:
-      "Industry-oriented trainer helping students master Java Full Stack, Flutter and scalable backend systems.",
-    thought:`Strong fundamentals make every technology easier to learn and every challenge easier to solve.`,
+  //   description:
+  //     "Industry-oriented trainer helping students master Java Full Stack, Flutter and scalable backend systems.",
+  //   thought:`Strong fundamentals make every technology easier to learn and every challenge easier to solve.`,
 
-    gradient:
-      "from-[#F6F3FF] via-[#FAF8FF] to-white",
+  //   gradient:
+  //     "from-[#F6F3FF] via-[#FAF8FF] to-white",
 
-    skills: [
-      "Java",
-      "Spring",
-      "Flutter",
-      "MySQL",
-      "REST APIs",
-      "Firebase",
-      "Hibernate"
-    ],
-  },
+  //   skills: [
+  //     "Java",
+  //     "Spring",
+  //     "Flutter",
+  //     "MySQL",
+  //     "REST APIs",
+  //     "Firebase",
+  //     "Hibernate"
+  //   ],
+  // },
 
   {
     id: 3,
@@ -89,14 +89,14 @@ const mentors = [
 
     image: "/mahesh.jpeg",
 
-    experience: 8,
+    experience: 5,
     students: 1800,
     projects: 110,
 
     description:
       "Guides students into Artificial Intelligence, Python development and Data Structures through industry-focused learning.",
 
-      thought:`he future belongs to those who question, experiment, and never stop learning every single day.`,
+      thought:`The future belongs to those who question, experiment, and never stop learning every single day.`,
     gradient:
       "from-[#EEF9FF] via-[#F7FCFF] to-white",
 
@@ -147,7 +147,7 @@ const mentors = [
 
     image: "/Sejal.png",
 
-    experience: 9,
+    experience: 4,
     students: 2500,
     projects: 0,
 
@@ -170,7 +170,7 @@ const mentors = [
   },
 
   {
-    id: 6,
+    id: 3,
     name: "Tanish Sir",
     role: "Management & Product Strategy",
 
